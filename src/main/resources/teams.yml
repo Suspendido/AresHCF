@@ -1,0 +1,230 @@
+TEAMS:
+  TEAM_SIZE: 8
+  ALLIES: 0
+  MAX_CLAIMS: 3
+  F_STUCK_MAX_MOVE: 5
+  F_HOSTAGE_MAX_MOVE: 20
+  F_HOSTAGE_MAX_HITS: 45
+  F_HOSTAGE_MAX_HEAL_POTIONS: 3
+  F_HOSTAGE_MAX_ABILITY_ITEMS: 3
+  DISBAND_WHILE_REGEN: false
+  KICK_WHILE_REGEN: false
+  JOIN_WHILE_REGEN: true
+  LEAVE_WHILE_REGEN: true
+  ALLOW_NEGATIVE_POINTS: true
+  TEAM_MAP_RADIUS: 25
+  NAME_MIN_LENGTH: 3
+  NAME_MAX_LENGTH: 10
+  ANNOUNCEMENT_MAX_LENGTH: 30
+TEAM_POINTS:
+  DEATH: 6
+  KILLS: 3
+WARZONE:
+  WARZONE_NORMAL: 500
+  WARZONE_NETHER: 500
+  WARZONE_BREAK: 500
+  WARZONE_BREAK_NETHER: 200
+SYSTEM_TEAMS:
+  DENIED_INTERACT:
+    - CHEST
+    - TRAPPED_CHEST
+    - STONE_BUTTON
+    - WOODEN_DOOR
+    - FENCE_GATE
+    - TRAP_DOOR
+    - WOODEN_DOOR
+    - HOPPER
+    - WOODEN_DOOR
+    - DROPPER
+    - DISPENSER
+    - ENCHANTMENT_TABLE
+    - BEACON
+    - FURNACE
+    - COMPARATOR
+    - REPEATER
+    - ANVIL
+    - WOOD_BUTTON
+    - LEVER
+    - BURNING_FURNACE
+    - BREWING_STAND
+  SAFEZONE: '&a%team%'
+  ROADS: '&6%team% Road'
+  EVENT: '&9%team%'
+  WARZONE: '&cWarzone'
+  WILDERNESS: '&7Wilderness'
+  ORE_MOUNTAIN: '&3%team%'
+  GLOWSTONE: '&6%team%'
+  CITADEL: '&5%team%'
+  CONQUEST: '&4%team%'
+  DEATHBAN: '&4Deathban'
+TEAM_DTR:
+  REGEN_PER_INTERVAL: 0.6
+  REGEN_DTR_INTERVAL: 30
+  REGEN_TIMER: 10
+  LOW_DTR: 0.55
+  DTR_FORMAT: '0.00'
+  DTR_PER_MEMBER:
+    - '1.01'
+    - '2.02'
+    - '3.03'
+    - '4.25'
+    - '5.25'
+  DTR_LOSS:
+    NORMAL: 0.55
+    END: 1.25
+    NETHER: 1.0
+    EVENTS: 0.55
+    CITADEL: 1.25
+  COLOR:
+    RAIDABLE: '&4'
+    LOW_DTR: '&e'
+    NORMAL: '&a'
+  SYMBOL:
+    FREEZE: '&c■'
+    REGENERATING: '&a▲'
+    NORMAL: '&a◀'
+RELATION_COLOR:
+  TEAMMATE: '&2'
+  ALLIED: '&9'
+  ENEMY: '&c'
+  FOCUSED: '&d'
+  ARCHER_TAG: '&e'
+  PVP_TIMER: '&6'
+  INVINCIBILITY: '&6'
+  KING: '&4'
+  SOTW: '&6'
+  STAFF: ''
+  STAFF_PREFIX: ''
+  KING_PREFIX: '&4[K] '
+FALLTRAP_CONFIG:
+  TASK_DELAY: 3
+  Y_LEVEL: 1
+  AMOUNT_PER_TICK: 5
+  PARTICLE: NOTE
+  PARTICLE_AMOUNT: 1
+  SOUND: NOTE_BASS_DRUM
+  ACTION_BAR_COOLDOWN:
+    BARS_AMOUNT: 20
+    SYMBOL: ▋
+    NON_COMPLETE_COLOR: '&c'
+    COMPLETE_COLOR: '&a'
+    ACTION_BAR: '&dFalltrap Progress&7: &r%actionbar% &9(%percent%%)'
+  FALLTRAP_MENU:
+    TITLE: '&dFalltrap Wall'
+    SIZE: 18
+    FALLTRAP_WALLS:
+      - CRAFTING_TABLE, 0, &eSelect crafting tables., &7Quick access during fights
+      - STONE_BRICK, 0, &eSelect stone bricks., &7Classic resistant style
+      - NETHER_BRICK, 0, &eSelect Nether bricks., &7Dark and elegant appearance
+      - SANDSTONE, 0, &eSelect sandstone., &7Perfect for desert traps
+      - IRON_BLOCK, 0, &eSelect iron blocks., &7Eye-catching metallic shine
+      - NONE, 0, &eNo additional walls., &7Just dig the hole
+  FALLTRAP_WAND:
+    NAME: '&a&oFalltrap Wand'
+    TYPE: WOOD_HOE
+    LORE:
+      - '&eRight/Left Click &6Block'
+      - '&b- &fSelect claim''s corners'
+      - ''
+      - '&eRight Click &6Air'
+      - '&b- &fCancel current claim'
+      - ''
+      - '&9Crouch &eLeft Click &6Block/Air'
+      - '&b- &fPurchase current claim'
+BASE_CONFIG:
+  TASK_DELAY: 1
+  BLOCKS_PER_TICK: 5
+  SET_FLOOR_TO_OUTLINE: true
+  PARTICLE: NOTE
+  PARTICLE_AMOUNT: 1
+  SOUND: NOTE_BASS_DRUM
+  ACTION_BAR_COOLDOWN:
+    BARS_AMOUNT: 20
+    SYMBOL: ▋
+    NON_COMPLETE_COLOR: '&c'
+    COMPLETE_COLOR: '&a'
+    ACTION_BAR: '&dBase Progress&7: &r%actionbar% &9(%percent%%)'
+  BASE_WALL_MENU:
+    TITLE: '&dBase Wall'
+    SIZE: 27
+    BASE_WALLS:
+      - STAINED_GLASS, 0, &eSelect &fWhite Glass &efor walls.
+      - STAINED_GLASS, 1, &eSelect &6Orange Glass &efor walls.
+      - STAINED_GLASS, 2, &eSelect &dMagenta Glass &efor walls.
+      - STAINED_GLASS, 3, &eSelect &bLight Blue Glass &efor walls.
+      - STAINED_GLASS, 4, &eSelect &eYellow Glass &efor walls.
+      - STAINED_GLASS, 5, &eSelect &aLime Glass &efor walls.
+      - STAINED_GLASS, 6, &eSelect &dPink Glass &efor walls.
+      - STAINED_GLASS, 7, &eSelect &8Gray Glass &efor walls.
+      - STAINED_GLASS, 8, &eSelect &7Light Gray Glass &efor walls.
+      - STAINED_GLASS, 9, &eSelect &3Cyan Glass &efor walls.
+      - STAINED_GLASS, 10, &eSelect &5Purple Glass &efor walls.
+      - STAINED_GLASS, 11, &eSelect &9Blue Glass &efor walls.
+      - STAINED_GLASS, 12, &eSelect &6Brown Glass &efor walls.
+      - STAINED_GLASS, 13, &eSelect &2Green Glass &efor walls.
+      - STAINED_GLASS, 14, &eSelect &4Red Glass &efor walls.
+      - STAINED_GLASS, 15, &eSelect &0Black Glass &efor walls.
+  BASE_HEIGHT_MENU:
+    TITLE: '&dBase Height'
+    SIZE: 9
+    BASE_HEIGHTS:
+      - 'LADDER, 9, 9, 9, &eHeight: &c9 Blocks'
+      - 'LADDER, 8, 8, 8, &eHeight: &c8 Blocks'
+      - 'LADDER, 7, 7, 7, &eHeight: &c7 Blocks'
+      - 'LADDER, 6, 6, 6, &eHeight: &c6 Blocks'
+      - 'LADDER, 5, 5, 5, &eHeight: &c5 Blocks'
+      - 'LADDER, 4, 4, 4, &eHeight: &c4 Blocks'
+      - 'LADDER, 3, 3, 2, &eHeight: &c3 Blocks'
+      - 'LADDER, 2, 2, 3, &eHeight: &c2 Blocks'
+  BASE_OUTLINE_MENU:
+    TITLE: '&dBase Outline'
+    SIZE: 27
+    BASE_OUTLINES:
+      - WOOL, 0, &eClick to select &fWhite Wool &eoutline.
+      - WOOL, 1, &eClick to select &6Orange Wool &eoutline.
+      - WOOL, 2, &eClick to select &dMagenta Wool &eoutline.
+      - WOOL, 3, &eClick to select &bLight Blue Wool &eoutline.
+      - WOOL, 4, &eClick to select &eYellow Wool &eoutline.
+      - WOOL, 5, &eClick to select &aLime Wool &eoutline.
+      - WOOL, 6, &eClick to select &dPink Wool &eoutline.
+      - WOOL, 7, &eClick to select &8Gray Wool &eoutline.
+      - WOOL, 8, &eClick to select &7Light Gray Wool &eoutline.
+      - WOOL, 9, &eClick to select &3Cyan Wool &eoutline.
+      - WOOL, 10, &eClick to select &5Purple Wool &eoutline.
+      - WOOL, 11, &eClick to select &9Blue Wool &eoutline.
+      - WOOL, 12, &eClick to select &6Brown Wool &eoutline.
+      - WOOL, 13, &eClick to select &2Green Wool &eoutline.
+      - WOOL, 14, &eClick to select &4Red Wool &eoutline.
+      - WOOL, 15, &eClick to select &0Black Wool &eoutline.
+  BASE_WAND:
+    NAME: '&a&oBase Wand'
+    TYPE: WOOD_HOE
+    LORE:
+      - '&eRight/Left Click &6Block'
+      - '&b- &fSelect claim''s corners'
+      - ''
+      - '&eRight Click &6Air'
+      - '&b- &fCancel current claim'
+      - ''
+      - '&9Crouch &eLeft Click &6Block/Air'
+      - '&b- &fPurchase current claim'
+CLAIMING:
+  MIN_SIZE: 5
+  MAX_SIZE: 40
+  CLAIM_SEPARATOR: 2
+  PRICE_PER_BLOCK: 0.25
+  SELL_MULTIPLIER: 0.8
+  MULTIPLIER_AREA: 250
+  MULTIPLIER_CLAIM: 500
+  CLAIM_WAND:
+    NAME: '&a&oClaiming Wand'
+    TYPE: WOOD_HOE
+    LORE:
+      - '&eRight/Left Click &6Block'
+      - '&b- &fSelect claim''s corners'
+      - ''
+      - '&eRight Click &6Air'
+      - '&b- &fCancel current claim'
+      - ''
+      - '&9Crouch &eLeft Click &6Block/Air'
+      - '&b- &fPurchase current claim'

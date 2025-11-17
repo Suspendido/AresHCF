@@ -1,0 +1,169 @@
+EVENT_SCHEDULE:
+  TIME_ZONE: America/New_York
+  TOLERANCE_SECONDS: 30
+  NO_EVENT_NAME: '&fNo events for this day'
+  NO_EVENT_TIME: ''
+  MENU:
+    TITLE: '&4&lEvents Schedule'
+    SIZE: 27
+    EMPTY_LORE:
+      - '&7There are not events for this day.'
+    FILLER:
+      ENABLED: true
+      MATERIAL: STAINED_GLASS_PANE
+      DATA: 7
+    STATIC_ITEMS:
+      info:
+        SLOT: 5
+        MATERIAL: BOOK_AND_QUILL
+        DISPLAY_NAME: '&4&lEvents Schedule'
+        LORE:
+          - '&7'
+          - '&7This are the weekly events'
+          - '&7'
+          - '&4&lPurge Event &718:00 PM EST'
+          - '&6&lChaos Event &7& &6&lKeyAll &722:00 PM EST'
+          - '&5&lConquest Event &722:00 PM EST'
+          - '&D&lDragon &7& &d&lDTC Event &722:00 PM EST'
+          - '&6&lPayload Event &720:00 PM EST'
+          - '&d&lBoost Event &722:00 PM EST'
+          - '&6&lCitadel Event &722:00 PM EST'
+          - ''
+    DAY_ITEMS:
+      DEFAULT:
+        MATERIAL: WOOL
+        DATA: 14
+        TODAY_MATERIAL: WOOL
+        TODAY_DATA: 5
+        PAST_MATERIAL: WOOL
+        PAST_DATA: 4
+        LORE:
+          - '&7Next Events:'
+          - '%event_lines%'
+      MONDAY:
+        DISPLAY_NAME: '&cMonday'
+        SLOT: 11
+      TUESDAY:
+        DISPLAY_NAME: '&cTuesday'
+        SLOT: 12
+      WEDNESDAY:
+        DISPLAY_NAME: '&cWednesday'
+        SLOT: 13
+      THURSDAY:
+        DISPLAY_NAME: '&cThursday'
+        SLOT: 14
+      FRIDAY:
+        DISPLAY_NAME: '&cFriday'
+        SLOT: 15
+      SATURDAY:
+        DISPLAY_NAME: '&cSaturday'
+        SLOT: 16
+      SUNDAY:
+        DISPLAY_NAME: '&cSunday'
+        SLOT: 17
+
+EVENTS:
+  MONDAY:
+    - name: '&4&lPurge Event'
+      time: '20:00'
+      commands:
+        - 'purge start 2h'
+      description:
+        - '&7'
+        - '&7For &c2 hours&7 you will be able to raid'
+        - '&7and loot every single faction on the server.'
+        - '&7'
+        - '&c&lREMEMBER'
+        - '&7Protect all entrances of your faction.'
+        - '&7'
+
+  TUESDAY:
+    - name: '&6Chaos & Keyall'
+      time: '22:00'
+      commands:
+        - 'chaos start'
+        - 'keyall give'
+      description:
+        - '&7'
+        - '&7Chaos mode will be activated and a'
+        - '&7&6Keyall&7 will be given to all players.'
+        - '&7'
+        - '&c&lREMEMBER'
+        - '&7Join on time so you do not miss your reward.'
+        - '&7'
+
+  WEDNESDAY:
+    - name: '&d&lConquest'
+      time: '22:00'
+      commands:
+        - 'conquest start'
+      description:
+        - '&7'
+        - '&7Fight for map control in the &dConquest&7 event.'
+        - '&7The team that captures the zones will receive'
+        - '&7the best rewards and prestige.'
+        - '&7'
+        - '&c&lTIP'
+        - '&7Organize your faction before entering.'
+        - '&7'
+
+  THURSDAY:
+    - name: '&b&lDragon Event'
+      time: '22:00'
+      commands:
+        - 'dragon start'
+      description:
+        - '&7'
+        - '&7Face the &bDragon&7 and obtain'
+        - '&7exclusive rewards by defeating it.'
+        - '&7'
+        - '&c&lIMPORTANT'
+        - '&7Only the strongest will achieve victory.'
+        - '&7'
+
+  FRIDAY:
+    - name: '&6DTC & OP Keyall'
+      time: '22:00'
+      commands:
+        - 'dtc start'
+        - 'keyall give op'
+      description:
+        - '&7'
+        - '&7Defend and break chests in the &6DTC&7 event.'
+        - '&7You will also receive an &aOP Keyall&7 with unique keys.'
+        - '&7'
+        - '&c&lREMEMBER'
+        - '&7Bring your faction to gain an advantage.'
+        - '&7'
+
+  SATURDAY:
+    - name: '&5&lCitadel'
+      time: '22:00'
+      commands:
+        - 'citadel start'
+      description:
+        - '&7'
+        - '&7Battle for control of the &5Citadel&7.'
+        - '&7The winning faction will gain dominance and rewards.'
+        - '&7'
+        - '&c&lPREPARE'
+        - '&7This is one of the most competitive events.'
+        - '&7'
+
+  SUNDAY:
+    - name: '&aBoost Event (x3)'
+      time: '22:00'
+      commands:
+        - 'boost start x3'
+      description:
+        - '&7'
+        - '&7During this event you will receive &ax3 Boost&7'
+        - '&7on rewards and server progression.'
+        - '&7'
+        - '&c&lTAKE ADVANTAGE'
+        - '&7It is the best way to progress faster.'
+        - '&7'
+
+MESSAGES:
+  LEFT: "&4%event% &7starts in &c%left%&7."
+  NO_EVENT: "&4[Events] &7There are not events for &c%day%&f."

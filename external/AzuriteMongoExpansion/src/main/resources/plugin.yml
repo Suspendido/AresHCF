@@ -1,0 +1,8 @@
+name: AzuriteMongoExpansion
+main: com.covapvp.azuritecross.AzuriteCrossPlugin
+version: 1.0.0
+author: CovaPvP
+api-version: 1.13
+depend: [PlaceholderAPI]
+description: Lightweight PlaceholderAPI expansion backed by MongoDB for Azurite cross-server values.
+

@@ -1,0 +1,24 @@
+SETTINGS:
+  REQUIRED_ONLINE: 3
+  AUTO_MATCH_INTERVAL_SECONDS: 600
+  MAX_PLAYERS_PER_TEAM: 10
+
+SPAWNS:
+  TEAM_ONE:
+    WORLD: world
+    X: 0.0
+    Y: 80.0
+    Z: 0.0
+    YAW: 0.0
+    PITCH: 0.0
+  TEAM_TWO:
+    WORLD: world
+    X: 10.0
+    Y: 80.0
+    Z: 0.0
+    YAW: 180.0
+    PITCH: 0.0
+
+KIT:
+  ARMOR: ''
+  INVENTORY: ''

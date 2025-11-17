@@ -1,0 +1,284 @@
+SCOREBOARD_INFO:
+  ENABLED: true
+  TITLE: '<p>&lSoupPvP &7&o[#1]' # If changer not enabled
+  LINES: '&7&m--------------------' # Cannot be empty. If you want it blank make it &7
+  LINES_ENABLED: true
+  LAST_LINE_ENABLED: true
+  SHOW_KILLSTREAK_ONLY_POSITIVE: true
+  SHOW_DATE_BELOW_TITLE: true
+  DATE_LINE: '            &7&o%date%             '
+  DATE_FORMAT: 'dd/MM/YY'
+
+TITLE_CONFIG:
+  CHANGER_ENABLED: true
+  CHANGER_TICKS: 120
+  CHANGES:
+    # ARES shimmer
+    - '&4&lCovaPvP &7┃ &fRivals'
+
+ACTION_BAR_CONFIG: # Set empty to disable
+  SEPARATOR: ' &8┃ '
+  STATS_ONLY_SPAWN: true
+  LINES:
+    STATS: '' # %kills%, %deaths%, %killstreak%
+    SOTW_TIMER: ''
+    SOTW_TIMER_ENABLED: ''
+    CLAIM: '' # %claim%
+    INVINCIBILITY: '' # %time%
+    CLASS_NAME: '' # %class%
+    BARD_ENERGY: '&6&lEnergy&7: &c%energy%'
+    BARD_EFFECT: '&6&lEffect&7: &c%time%'
+    MAGE_ENERGY: '&5&lEnergy&7: &c%energy%'
+    MAGE_EFFECT: '&5&lEffect&7: &c%time%'
+    PVP_TIMER: ''
+    ANTI_CLEAN: ''
+    SPAWN_TIMER: ''
+    HQ_TIMER: ''
+    GLOBAL_ABILITY: ''
+    COMBAT: ''
+    ENDERPEARL: ''
+    APPLE: ''
+    ARCHER_TAG: ''
+    LOGOUT: ''
+    ROD: ''
+    WARMUP: ''
+    CAMP_TIMER: ''
+    F_STUCK: ''
+    F_HOSTAGE: ''
+    REBOOT: ''
+
+FOOTER:
+  ENABLED: true
+  LINES:
+    - '&7&m'
+    - '%footer%'
+
+CLAIM:
+  ENABLED: true
+  LINES:
+    - '<p>&lClaim %claim%'
+
+KOTH:
+  ENABLED: true
+  LINES:
+    - '%color%%koth%&7: &c%rem%'
+
+ANTI_CLEAN:
+  ENABLED: true
+  LINES:
+    - '<p>&lRemaining: &c%rem%'
+    - ''
+    - '&b&lLinked: %team%'
+    - '&3&l%rem%'
+
+BOOST:
+  ENABLED: true
+  LINES:
+    - "&d&lBoost &7(&5x%multiplier%&7)&7: &c%rem%"
+
+DRAGON_EVENT:
+  ENABLED: true
+  LINES:
+    - '&5&lEnd Dragon&7: &c%rem%'
+
+CHAOS_EVENT:
+  ENABLED: true
+  LINES:
+    - '&6&lChaos Event&7: &c%rem%'
+
+RAIDER_EVENT:
+  ENABLED: true
+  EMPTY_TEAM: '&7No team'
+  LINES:
+    - '&4&lRaider Event&7: &c%rem%'
+    - ''
+    - '&7Your points&7: &c%raider_points%'
+
+HELLCAGE_EVENT:
+  ENABLED: true
+  NO_MATCH: '&7Waiting for fight'
+  NO_NEXT: '&7Waiting in queue'
+  NO_QUEUE_PREVIEW: '&7Empty'
+  TOP_EMPTY: '&7N/A'
+  QUEUE_PREVIEW_LIMIT: 3
+  LINES:
+    - '&4&lHellCage'
+    - '&7Use: &c/hellcage join'
+    - '&7Factions: &c%hellcage_queue%'
+    - '&7Fight: &c%hellcage_match%'
+    - '&7Next: &c%hellcage_next%'
+    - '&7Queue: &c%hellcage_queue_preview%'
+    - '&7Top:'
+    - '&c1) %hellcage_top_1_name% &7(&c%hellcage_top_1_wins%&7)'
+    - '&c2) %hellcage_top_2_name% &7(&c%hellcage_top_2_wins%&7)'
+    - '&c3) %hellcage_top_3_name% &7(&c%hellcage_top_3_wins%&7)'
+
+PAYLOAD:
+  ENABLED: true
+  LINES:
+    - '           &6&lPayload&7' #DO NOT USE %rem% HERE, it will be replaced with infinite dashes
+    - '&7&m'
+    - '&7&l● &6&lDistance&7: &f%distance%'
+    - '&7&l● &6&lSpeed&7: &f%speed%'
+    - '&7&l● &6&lDirection&7: &f%direction%'
+
+FOOTER_CONFIG:
+  CHANGER_TICKS: 3000 # Less for faster changing, more for slower changing
+  # Create as many as you want
+  CHANGES:
+    - '&7covapvp.com'
+    - '&bcovapvp.com/discord'
+    - '&3x.com/CovaPvP'
+
+KITS_INFO:
+  - '&4• &fKills&7: &a%kills%'
+  - '&4• &fDeaths&7: &c%deaths%'
+  - '&4• &fBalance&7: &2$&a%balance%'
+
+SOUP_INFO:
+  - '&fKills&7: &c%kills%'
+  - '&fDeaths&7: &4%deaths%'
+  - '&fKillstreak&7: &3%killstreak%'
+  - '&fCredits&7: &a%credits%'
+
+DEATHBAN_INFO:
+  TIME: '&c&lDeathban&7: &c'
+  LIVES: '&a&lLives&7: &c'
+
+PLAYER_TIMERS:
+  SOTW: '&a&lSOTW &aends in &l'
+  SOTW_OFF: '&c&l&mSOTW&7: &c'
+  INVINCIBILITY: '&a&lPvP Timer&7: &c'
+  PVP_TIMER: '&a&lPvP Timer&7: &c'
+  COMBAT_TAG: '&c&lSpawn Tag&7: &c'
+  ENDER_PEARL: '&e&lEnderpearl&7: &c'
+  APPLE: '&e&lApple&7: &c'
+  GAPPLE: '&5&lGapple&7: &c'
+  STUCK: '&4&lStuck&7: &c'
+  HOSTAGE: '&4&lHostage&7: &c'
+  HQ: '&9&lHome&7: &c'
+  ARCHER_TAG: '&6&lArcher Tag&7: &c'
+  WARMUP: '&b&lClass Warmup&7: &c'
+  LOGOUT: '&4&lLogout&7: &c'
+  ACTIVE_CLASS: ''
+  SPAWN: '&a&lSpawn&7: &c'
+  ABILITIES: '%ability%&7: &c' # %ability%&7: &f if you want per ability cooldown
+  GLOBAL_ABILITIES: '<p>&lAbilities Item&7: &c'
+  PRE_EOTW: '&4&lPRE-EOTW&7: &c'
+  PURGE: '&4&lPurge&7: &c'
+  DTC: '&5&lDTC&7: &c'
+  FISHING_ROD: '&a&lRod&7: &c'
+  APPLE_LIMIT: '<p>&lApple Limit&7: &f%amount%/%max-amount%'
+  CAMP: '&5&lCamp&7: &c'
+  ANTI_CLEAN: '<p>&lAntiClean&7: &c'
+  RAID_TIMER: '&2&lRaid Prot&7: &c'
+  REBOOT: '&4&lReboot&7: &c'
+
+HOSTAGE_TIMER:
+  ENABLED: true
+  LINES:
+    - ''
+    - '&4• &c&lHits: &f%hits_left%&7/&f%hits_max%'
+    - '&4• &c&lPotions: &f%pots_left%&7/&f%pots_max%'
+    - '&4• &c&lAbilities: &f%abilities_left%&7/&f%abilities_max%'
+
+BARD_CLASS:
+  BARD_ENERGY: ''
+  BARD_EFFECT: ''
+
+MAGE_CLASS:
+  MAGE_ENERGY: ''
+  MAGE_EFFECT: ''
+
+GHOST_CLASS:
+  MODE: ''
+  QUARTZ: '&7&lStealth&7: &c'
+
+ROGUE_CLASS:
+  BACKSTAB: '&e&lBackstab&7: &c'
+
+MINER_CLASS:
+  INVIS: ''
+  DIAMONDS: '&b&lDiamonds&7: &c'
+
+BOMBER_CLASS:
+  BOMBER_ENERGY: '&6Energy: &c'
+  BOMBER_EFFECT: '&6Effect: &c'
+  TNT_COOLDOWN: '&6&lTNT launcher&7: &c'
+  MINECART_COOLDOWN: '&c&lAerial Bombardment&7: &c'
+
+YETI_CLASS:
+  ICE_COOLDOWN: '&3&lIce Lock&7: &c'
+  SNOWBALL_COOLDOWN: '&b&lSnowball&7: &c'
+
+FISHERMAN_CLASS:
+  SOUP_COOLDOWN: '&9&lGrandma''s Stew &f'
+  ROD_COOLDOWN: '&e&lFisherman''s Rod &f'
+
+CHEMIST_CLASS:
+  ALCHEMIST_STAFF_COOLDOWN: '&5&lAlchemistStaff &f'
+  TOXIC_DYE_COOLDOWN: '&2&lToxicEye &f'
+
+SPIDER_CLASS:
+  VENOM_BLOOD_COOLDOWN: '&5&lBlood Toxic &f'
+  WEB_COOLDOWN: '&2&lCoweb &f'
+
+CONQUEST:
+  FORMAT_POINTS: '&e%team%&7: &f%points%'
+  LINES:
+    - '&7'
+    - '&6&lConquest'
+    - '&f &f%points-1%'
+    - '&f &f%points-2%'
+    - '&f &f%points-3%'
+    - '&7'
+    - ' &e%yellow% &7- &c%red% '
+    - ' &a%green% &7- &9%blue%'
+
+KILL_THE_KING:
+  ENABLED: true
+  LINES:
+    - '&7&m--------------------'
+    - '<p>KillTheKing'
+    - ' &fKing&7: <p>%king%'
+    - ' &fHealth&7: &c%health%❤'
+    - ' &fLocation&7: &7&o%loc%'
+
+TEAM_FOCUS:
+  ENABLED: true
+  LINES_PLAYER:
+    - '&7&m--------------------'
+    - '<p>&l%team% &7(Focused)'
+    - '<p>Home&7: &f%hq%'
+    - '<p>DTR&7: %dtr-color%%dtr%%dtr-symbol%'
+    - '<p>Online&7: &f%online%'
+  LINES_SYSTEM:
+    - '<p>&l%team% &7(Focused)'
+    - '<p>&lCoords&7: &c%hq%'
+
+STAFF_MODE:
+  ENABLED: true
+  VANISH_NO_MODMODE: # They are vanished but not in staff mode.
+    - '&7[S] &fVanished&7: &7%vanished%'
+    - '&7&m--------------------'
+  MOD_MODE:
+    - '&4&lStaff Mode'
+    - ' &c• &fChat: &5%phoenix_player_channel%'
+    - ' &c• &fVanished&7: <p>%vanished%'
+    - ' &c• &fOnline&7: &a%bungee_rivals%'
+    - ''
+
+HSTAFF_MODE:
+  ENABLED: true
+  VANISH_NO_MODMODE: # They are vanished but not in staff mode.
+    - ' &c• &fVanished&7: %vanished%'
+    - '&7&m--------------------'
+  MOD_MODE:
+    - '&4&lStaff Mode'
+    - ' &c• &fChat&7: &5%phoenix_player_channel%'
+    - ' &c• &fVanished&7: <p>%vanished% '
+    - ' &c• &fOnline&7: &a%bungee_rivals% &7(&b%staff%&7)'
+    - ' &c• &fTPS&7: &a%tps%'
+
+CUSTOM_TIMERS:
+  FORMAT: '%displayName%&7: &c'

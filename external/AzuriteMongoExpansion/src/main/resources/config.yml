@@ -1,0 +1,26 @@
+MONGO:
+  # If URI is provided (non-empty), it will be used directly.
+  URI: ""
+  # Otherwise, build from host (and optional auth)
+  HOST: "127.0.0.1:27017"
+  DATABASE: "Ares"
+  AUTH:
+    ENABLED: false
+    USERNAME: "admin"
+    PASSWORD: "Password"
+
+# Collection where Ares writes map values
+COLLECTION: "azurite_map"
+
+# Optional: default database and per-server overrides
+DEFAULT_DATABASE: "Ares"
+DATABASES:
+  Rivals: "rivals"
+  Kits: "kits"
+  Origins: "origins"
+
+# Cache time in milliseconds for Mongo documents (to reduce DB hits)
+CACHE_TTL: 3000
+
+# Placeholder identifier (default: azurite)
+IDENTIFIER: "azurite"
